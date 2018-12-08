@@ -27,8 +27,12 @@ To build the robot, we used this video from SparkFun's YouTube channel as guidan
 
 Our robot uses a combination of two Shadow Robot chassis to create a 4-wheeled robot. To connect the two frames, we used a mix of zip-ties and tape across overlapping areas of the base.
 
-# Code
-[Code for Running Project](../blob/master/server/main.c)
+# Running the Code
+[Main Code for Running Project](../blob/master/server/main.c)
+//How to setup client/server
+//Link to page and steps for setting up IMU for RPiZero and RPi3
+//Link for setting up RPi camera
+
 
 # Finished Product
 //Link to YouTube video of final demo
