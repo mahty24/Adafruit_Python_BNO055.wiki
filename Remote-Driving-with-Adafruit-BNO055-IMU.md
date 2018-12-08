@@ -20,7 +20,8 @@ The battery packs are essential for supplying power to the Raspberry Pi, motors 
 # Assembling the Robot 
 To build the robot, we used this video from SparkFun's YouTube channel as guidance for chassis assembly:
 
-{{https://www.youtube.com/watch?v=aJRYTqZu5OE}}
+[![Robot Chassis Assembly](https://img.youtube.com/vi/aJRYTqZu5OE/0.jpg)](https://www.youtube.com/watch?v=aJRYTqZu5OE "SparkFun - Shadow Chassis Assembly Guide
+")
 
 # Running the Code
 ``
