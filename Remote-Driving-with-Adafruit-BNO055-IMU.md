@@ -26,6 +26,6 @@ To build the robot, we used this video from SparkFun's YouTube channel as guidan
 Our robot uses a combination of two Shadow Robot chassis to create a 4-wheeled robot. To connect the two frames, we used a mix of zip-ties and tape across overlapping areas of the base.
 
 # Running the Code
-``
-# Future Works
+[Code for Running Project](../blob/master/server/main.c)
 
+# Future Works
