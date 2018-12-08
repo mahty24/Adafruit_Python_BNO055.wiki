@@ -29,9 +29,9 @@ Our robot uses a combination of two Shadow Robot chassis to create a 4-wheeled r
 
 # Running the Code
 [Main Code for Running Project](../blob/master/server/main.c)
-//How to setup client/server
-//Link to page and steps for setting up IMU for RPiZero and RPi3
-//Link for setting up RPi camera
+* //How to setup client/server
+* //Link to page and steps for setting up IMU for RPiZero and RPi3
+* //Link for setting up RPi camera
 
 
 # Finished Product
