@@ -23,6 +23,8 @@ To build the robot, we used this video from SparkFun's YouTube channel as guidan
 [![Robot Chassis Assembly](https://img.youtube.com/vi/aJRYTqZu5OE/0.jpg)](https://www.youtube.com/watch?v=aJRYTqZu5OE "SparkFun - Shadow Chassis Assembly Guide
 ")
 
+Our robot uses a combination of two Shadow Robot chassis to create a 4-wheeled robot. To connect the two frames, we used a mix of zip-ties and tape across overlapping areas of the base.
+
 # Running the Code
 ``
 # Future Works
