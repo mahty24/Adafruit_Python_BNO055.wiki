@@ -1,7 +1,7 @@
 # Introduction
 Team Members: Mahetem Moges, Wayne Stevens, Nnaemeka Igwe, Chidike Iromuanya
  
-Welcome to the WiFi FPV Controlled Robot Wiki! On this page, you will learn the components we used for this project and the steps needed to recreate the results. Our team of engineers decided to create a car robot that can be guided by data from an Adafruit BNO055 IMU, with the help of two Raspberry Pi Zeros. One Pi, located with a driver, will receive angle data from a connected IMU and send a command to the Pi on the robot over WiFi. The Pi on the robo then reads the IMU data and does the calculations necessary to provide the appropriate PWM signal to the motors of wheels of the robot. The Pi on the robot will then receive the PWM data and provide the exact power to be supplied to each motor, relative to the motion of the controller. A Raspberry Pi camera mounted on the robot will also provide a live stream of the robot's path so that a driver can control the robot without seeing it directly. Data from the IMU and the camera will be sent using socket communication over WiFi. 
+Welcome to the WiFi FPV Controlled Robot Wiki! On this page, you will learn the components we used for this project and the steps needed to recreate the results. Our team of engineers decided to create a car robot that can be guided by data from an Adafruit BNO055 IMU, with the help of two Raspberry Pi Zeros. One Pi, located with a driver, will receive angle data from a connected IMU and send a command to the Pi on the robot. The Pi on the robot then finds these command from the data received and send them to an H-bridge that controls the robot motors. A Raspberry Pi camera mounted on the robot will also provide a live stream of the robot's path so that a driver can control the robot without seeing it directly. Data from the IMU and the camera will be sent using WiFi. 
 
 # Components List
 * Two Raspberry Pi Zeros
@@ -15,6 +15,7 @@ Welcome to the WiFi FPV Controlled Robot Wiki! On this page, you will learn the 
 * Raspberry Pi Camera
 * Raspberry Pi Camera mount
 * Long Breadboard to mount IMU and power block
+* One H-bridge motor driver form Sparkfun
 
 
 The battery packs are essential for supplying power to the Raspberry Pi and the motors for the wheels. The Raspberry Pi will power the camera. The camera needs to be mounted for stability, so we rigged it to a custom plastic fitting. Zip ties were the best mechanisms for tying together the two chassis in order to create a 4-wheeled robot. The zip ties are also useful for keeping battery sources rigid to the frame of the robot.
