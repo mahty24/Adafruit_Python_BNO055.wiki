@@ -30,13 +30,11 @@ To build the robot, we used this video from SparkFun's YouTube channel as guidan
 
 Our robot uses a combination of two Shadow Robot chassis to create a 4-wheeled robot. To connect the two frames, we used a mix of zip-ties and tape across overlapping areas of the base. 
 
-The four DC hub motors receive power outputs from the TB6612FNG Motor Driver H-Bridge circuit connected to the raspberry pi. There are two PWM outputs coming from the pi, one of those output signals controls two motors on the left side of the vehicle while the other PWM signal controls two motors on the right side of the vehicle. The two 7.4 V LiPo cells are connected in series to provide approximately 15.2 V to the motors. This configuration allows for efficient movement and turning.
+The four DC hub motors receive power outputs from the TB6612FNG Motor Driver H-Bridge circuit connected to the raspberry pi. There are two PWM outputs coming from the pi, one of those output signals controls two motors on the left side of the vehicle while the other PWM signal controls two motors on the right side of the vehicle. The two 7.4 V LiPo cells are connected in series to provide approximately 15.2 V to the motors. This configuration allows for efficient movement and turning. [Here](https://learn.sparkfun.com/tutorials/tb6612fng-hookup-guide#board-overview) is the link with pin description for the Sparkfun Motor Driver. We followed those descriptions and connected the standby pin to a 3.3V pin from the Pi to make the driver functional. If the standby pin is not connected to a 3.3 V source the robot will not move.
 
 To aid the setting up of the Raspberry Pi camera stream, we used the below webpage, directly from the RPi website, to configure the camera. This page along with the embedded video will guide you in streaming the video from one computer to another.
 
-[This](https://www.raspberrypi.org/documentation/usage/camera/raspicam/raspivid.md) is the link for the instruction to set up the raspberry pi camera.
-
-Below is a YouTube video showing how to set up and run the Pi camera.
+[This](https://www.raspberrypi.org/documentation/usage/camera/raspicam/raspivid.md) is the link for the instruction to set up the raspberry pi camera, and below is a YouTube video showing how to set up and run the Pi camera.
 
 [![Streaming Raspberry Pi Video from One Computer to Another](https://img.youtube.com/vi/JjPsW-7FUng/0.jpg)](https://www.youtube.com/watch?v=JjPsW-7FUng "Raspberry Pi camera module streaming video to another computer
 ")
