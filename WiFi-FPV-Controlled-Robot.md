@@ -56,4 +56,5 @@ https://www.raspberrypi.org/documentation/usage/camera/raspicam/raspivid.md
 
 
 # Finished Product
-//Link to YouTube video of the final demo
+[![WiFi FPV Controlled Robot](https://img.youtube.com/vi/6HYgkulTdMA/0.jpg)](https://www.youtube.com/watch?v=6HYgkulTdMA "WiFi FPV Controlled Robot
+")
