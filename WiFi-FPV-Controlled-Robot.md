@@ -17,7 +17,7 @@ Welcome to the WiFi FPV Controlled Robot Wiki! On this page, you will learn the 
 * Raspberry Pi Camera
 * Raspberry Pi Camera mount
 * Long Breadboard to mount IMU and power block
-* One H-bridge motor driver form Sparkfun
+* One H-bridge motor driver from Sparkfun
 
 
 The battery packs are essential for supplying power to the Raspberry Pi and the motors for the wheels. The Raspberry Pi will power the camera. The camera needs to be mounted for stability, so we rigged it to a custom plastic fitting. Zip ties were the best mechanisms for tying together the two chassis in order to create a 4-wheeled robot. The zip ties are also useful for keeping battery sources rigid to the frame of the robot.
@@ -31,7 +31,12 @@ To build the robot, we used this video from SparkFun's YouTube channel as guidan
 Our robot uses a combination of two Shadow Robot chassis to create a 4-wheeled robot. To connect the two frames, we used a mix of zip-ties and tape across overlapping areas of the base. 
 
 The four DC hub motors receive PWM outputs from the TB6612FNG Motor Driver H-Bridge circuit connected to the raspberry pi. There are two PWM outputs coming from the pi, one of those output signals controls two motors on the left side of the vehicle while the other PWM signal controls two motors on the right side of the vehicle. The two 7.4 V LiPo cells are connected in series to provide approximately 15.2 V to the motors. This configuration allows for efficient movement and turning.
+To aid the setting up of the Raspberry Pi camera stream, we used the below webpage, directly from the RPi website, to configure the camera. This page along with the embedded video will guide you in streaming the video from one computer to another.
 
+[This](https://www.raspberrypi.org/documentation/usage/camera/raspicam/raspivid.md) is the link for the instruction to set up the raspberry pi camera.
+
+[![Streaming Raspberry Pi Video from One Computer to Another](https://img.youtube.com/vi/JjPsW-7FUng/0.jpg)](https://www.youtube.com/watch?v=JjPsW-7FUng "Raspberry Pi camera module streaming video to another computer
+")
 # The Code
 
 ## Explanation
@@ -53,14 +58,8 @@ For the server side, first, compile the C++ code in the server folder. Using ter
 
 On the client side, go to the directory of the client code and run the code using `sudo python client.py`. It will start displaying angle values and confirmation messages received from the server. You can tilt the IMU forward and backward to move the robot forward and backward respectively. Tilting to the right and the left will turn the robot likewise. 
 
-To aid the setting up of the Raspberry Pi camera stream, we used the below webpage, directly from the RPi website, to configure the camera. This page along with the embedded video will guide you in streaming the video from one computer to another.
-
-[This] (https://www.raspberrypi.org/documentation/usage/camera/raspicam/raspivid.md) is the link for the instruction to set up the raspberry pi camera.
-
-[![Streaming Raspberry Pi Video from One Computer to Another](https://img.youtube.com/vi/JjPsW-7FUng/0.jpg)](https://www.youtube.com/watch?v=JjPsW-7FUng "Raspberry Pi camera module streaming video to another computer
-")
-
-# Finished Product
+# Final Demo
 Below is a YouTube video showing the final robot demo.
+
 [![WiFi FPV Controlled Robot](https://img.youtube.com/vi/6HYgkulTdMA/0.jpg)](https://www.youtube.com/watch?v=6HYgkulTdMA "WiFi FPV Controlled Robot
 ")
