@@ -48,7 +48,7 @@ The client and the server code can be found here: [Client Server Code](../blob/m
 In order to set up the IMU with the Raspberry Pi Zero, we used the following webpage for guidance. [BNO055
 IMU wiring](https://learn.adafruit.com/bno055-absolute-orientation-sensor-with-raspberry-pi-and-beaglebone-black/hardware). You only need to follow the wiring instruction found on the page. When you get to the instruction to disable the kernel serial port, come to the instruction below.
 
-1. run `sudo raspi-config' on a terminal
+1. run `sudo raspi-config` on a terminal
 2. go to interfaces and serial
 3. click `no` for the first prompt and `yes` for the second and reboot the Pi
 
