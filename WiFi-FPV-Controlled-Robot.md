@@ -54,12 +54,13 @@ For the server side, first, compile the C++ code in the server folder. Using ter
 On the client side, go to the directory of the client code and run the code using `sudo python client.py`. It will start displaying angle values and confirmation messages received from the server. You can tilt the IMU forward and backward to move the robot forward and backward respectively. Tilting to the right and the left will turn the robot likewise. 
 
 To aid the setting up of the Raspberry Pi camera stream, we used the below webpage, directly from the RPi website, to configure the camera. This page along with the embedded video will guide you in streaming the video from one computer to another.
-[Here](https://www.raspberrypi.org/documentation/usage/camera/raspicam/raspivid.md) is the link to set up the raspberry pi camera.
+
+[This] (https://www.raspberrypi.org/documentation/usage/camera/raspicam/raspivid.md) is the link for the instruction to set up the raspberry pi camera.
 
 [![Streaming Raspberry Pi Video from One Computer to Another](https://img.youtube.com/vi/JjPsW-7FUng/0.jpg)](https://www.youtube.com/watch?v=JjPsW-7FUng "Raspberry Pi camera module streaming video to another computer
 ")
 
-
 # Finished Product
+Below is a YouTube video showing the final robot demo.
 [![WiFi FPV Controlled Robot](https://img.youtube.com/vi/6HYgkulTdMA/0.jpg)](https://www.youtube.com/watch?v=6HYgkulTdMA "WiFi FPV Controlled Robot
 ")
