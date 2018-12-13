@@ -28,7 +28,9 @@ To build the robot, we used this video from SparkFun's YouTube channel as guidan
 [![Robot Chassis Assembly](https://img.youtube.com/vi/aJRYTqZu5OE/0.jpg)](https://www.youtube.com/watch?v=aJRYTqZu5OE "SparkFun - Shadow Chassis Assembly Guide
 ")
 
-Our robot uses a combination of two Shadow Robot chassis to create a 4-wheeled robot. To connect the two frames, we used a mix of zip-ties and tape across overlapping areas of the base.
+Our robot uses a combination of two Shadow Robot chassis to create a 4-wheeled robot. To connect the two frames, we used a mix of zip-ties and tape across overlapping areas of the base. 
+
+The four DC hub motors receive PWM outputs from the TB6612FNG Motor Driver H-Bridge circuit connected to the raspberry pi. There are two PWM outputs coming from the pi, one of those output signals controls two motors on the left side of the vehicle while the other PWM signal controls two motors on the right side of the vehicle. The two 7.4 V LiPo cells are connected in series to provide approximately 15.2 V to the motors. This configuration allows for efficient movement and turning.
 
 # The Code
 
