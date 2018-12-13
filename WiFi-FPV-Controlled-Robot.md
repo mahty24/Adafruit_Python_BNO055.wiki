@@ -1,7 +1,7 @@
 # Introduction
 Team Members: Mahetem Moges, Wayne Stevens, Nnaemeka Igwe, Chidike Iromuanya
  
-Welcome to the WiFi FPV Controlled Robot Wiki! On this page, you will learn the components we used for this project and the steps needed to recreate the results. Our team of engineers decided to create a robot that can be guided by data from an Adafruit BNO055 IMU, with the help of two Raspberry Pi Zeros. One Pi, located on a controller, will receive positional data from a connected IMU and send it to a client server. The client server then reads the IMU data and does the calculations necessary to provide the appropriate PWM signal to the motors of wheels of the robot. The Pi on the robot will then receive the PWM data and provide the exact power to be supplied to each motor, relative to the motion of the controller. A Raspberry Pi camera mounted on the robot will also provide a livestream of the robot's path so that a driver can control the robot without seeing it directly. Data from the IMU and the camera will be sent using socket communication over WiFi. 
+Welcome to the WiFi FPV Controlled Robot Wiki! On this page, you will learn the components we used for this project and the steps needed to recreate the results. Our team of engineers decided to create a robot that can be guided by data from an Adafruit BNO055 IMU, with the help of two Raspberry Pi Zeros. One Pi, located on a controller, will receive positional data from a connected IMU and send it to a client server. The client-server then reads the IMU data and does the calculations necessary to provide the appropriate PWM signal to the motors of wheels of the robot. The Pi on the robot will then receive the PWM data and provide the exact power to be supplied to each motor, relative to the motion of the controller. A Raspberry Pi camera mounted on the robot will also provide a live stream of the robot's path so that a driver can control the robot without seeing it directly. Data from the IMU and the camera will be sent using socket communication over WiFi. 
 
 # Components List
 * Two Raspberry Pi Zeros
@@ -35,13 +35,15 @@ The client and the server code can be found here: [Client Server Code](../blob/m
 
 ## Running The Code
 For both sides of the Raspberry Pi, log in to the Pis and download the GitHub repository at [Adafruit_Python_BNO055](../blob/master).
-For the server side, first, compile the C++ code in the server folder. Using terminal go to the directory of the server folder and run the executable file using the command `sudo ./[NAME OF THE EXECUTABLE FILE]` you will jump to the second line and stop. I will not do anything until it connects to the client.
+For the server side, first, compile the C++ code in the server folder. Using terminal go to the directory of the server folder and run the executable file using the command `sudo ./[NAME OF THE EXECUTABLE FILE]`. It will jump to the second line and stop. It will not do anything until it connects to the client.
+
+On the client side, go to the directory of the client code and run the code using `sudo python client.py`. It will start displaying angle values and confirmation messages received from the server. You can tilt the IMU forward and backward to move the robot forward and backward respectively. Tilting to the right and the left will turn the robot likewise. 
  
-In order to setup the IMU with the Raspberry Pi Zero, we used this webpage for guidance: 
+In order to set up the IMU with the Raspberry Pi Zero, we used this webpage for guidance: 
 https://learn.adafruit.com/bno055-absolute-orientation-sensor-with-raspberry-pi-and-beaglebone-black/overview
 
 * //Link for setting up RPi camera
 
 
 # Finished Product
-//Link to YouTube video of the the final demo
+//Link to YouTube video of the final demo
