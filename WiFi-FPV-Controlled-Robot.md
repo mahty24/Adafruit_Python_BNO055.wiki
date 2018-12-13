@@ -27,14 +27,16 @@ To build the robot, we used this video from SparkFun's YouTube channel as guidan
 
 Our robot uses a combination of two Shadow Robot chassis to create a 4-wheeled robot. To connect the two frames, we used a mix of zip-ties and tape across overlapping areas of the base.
 
-# Running the Code
-In order to create an efficient system for data transfer, we set up a client server written in Python that received IMU data from the controller. The client code then uses the IMU data to calculate how much power will be driven to each motor, determining the direction of motion for the robot. The Pi on-board the robot receives PWM values from the client server and provides those values directly to the motors. 
-The client code can be found here:
-[Client Server Code](../blob/master/server/main.c)
+# The Code
+## Explanation
+In order to create an efficient system for data transfer over WiFi, we set up a client-server socket communication. Since the IMU library is written in Python, we set up one side of the communication using Python. We set up the client side with Python and the server side with C++. The client can be written in C++ and server in Python. There was no reason for our choice. The client code reads angle data from the IMU and calculates a two PWM signal: one for the left side and another for the right side of the robot wheels. These signals are sent over WiFi to the server. The server parses through the data it receives for the PWM values. It then passes these PWM signals to the designated pins. 
+The client and the server code can be found here: [Client Server Code](../blob/master/server/main.c) and 
+[Robot Code](../blob/master/server/main.c).
 
-The Robot code can be found here: 
-[Robot Code](../blob/master/server/main.c)
-
+## Running The Code
+For both sides of the Raspberry Pi, log in to the Pis and download the GitHub repository at [Adafruit_Python_BNO055](../blob/master).
+For the server side, first, compile the C++ code in the server folder. Using terminal go to the directory of the server folder and run the executable file using the command `sudo ./[NAME OF THE EXECUTABLE FILE]` you will jump to the second line and stop. I will not do anything until it connects to the client.
+ 
 In order to setup the IMU with the Raspberry Pi Zero, we used this webpage for guidance: 
 https://learn.adafruit.com/bno055-absolute-orientation-sensor-with-raspberry-pi-and-beaglebone-black/overview
 
@@ -42,4 +44,4 @@ https://learn.adafruit.com/bno055-absolute-orientation-sensor-with-raspberry-pi-
 
 
 # Finished Product
-//Link to YouTube video of final demo
+//Link to YouTube video of the the final demo
