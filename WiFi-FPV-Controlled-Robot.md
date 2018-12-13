@@ -28,19 +28,25 @@ To build the robot, we used this video from SparkFun's YouTube channel as guidan
 Our robot uses a combination of two Shadow Robot chassis to create a 4-wheeled robot. To connect the two frames, we used a mix of zip-ties and tape across overlapping areas of the base.
 
 # The Code
+
 ## Explanation
 In order to create an efficient system for data transfer over WiFi, we set up a client-server socket communication. Since the IMU library is written in Python, we set up one side of the communication using Python. We set up the client side with Python and the server side with C++. The client can be written in C++ and server in Python. There was no reason for our choice. The client code reads angle data from the IMU and calculates a two PWM signal: one for the left side and another for the right side of the robot wheels. These signals are sent over WiFi to the server. The server parses through the data it receives for the PWM values. It then passes these PWM signals to the designated pins. 
 The client and the server code can be found here: [Client Server Code](../blob/master/server/main.c) and 
 [Robot Code](../blob/master/server/main.c).
+
+## IMU Setup
+In order to set up the IMU with the Raspberry Pi Zero, we used the following webpage for guidance. [BNO055
+IMU wiring](https://learn.adafruit.com/bno055-absolute-orientation-sensor-with-raspberry-pi-and-beaglebone-black/hardware). You only need to follow the wiring instruction found on the page. When you get to the instruction to disable the kernel serial port, come to the instruction below.
+
+1. run `sudo raspi-config' on a terminal
+2. go to interfaces and serial
+3. click `no` for the first prompt and `yes` for the second and reboot the Pi
 
 ## Running The Code
 For both sides of the Raspberry Pi, log in to the Pis and download the GitHub repository at [Adafruit_Python_BNO055](../blob/master).
 For the server side, first, compile the C++ code in the server folder. Using terminal go to the directory of the server folder and run the executable file using the command `sudo ./[NAME OF THE EXECUTABLE FILE]`. It will jump to the second line and stop. It will not do anything until it connects to the client.
 
 On the client side, go to the directory of the client code and run the code using `sudo python client.py`. It will start displaying angle values and confirmation messages received from the server. You can tilt the IMU forward and backward to move the robot forward and backward respectively. Tilting to the right and the left will turn the robot likewise. 
- 
-In order to set up the IMU with the Raspberry Pi Zero, we used the following webpage for guidance. 
-https://learn.adafruit.com/bno055-absolute-orientation-sensor-with-raspberry-pi-and-beaglebone-black/overview
 
 To aid the setting up of the Raspberry Pi camera stream, we used the below webpage, directly from the RPi website, to configure the camera. This page along with the embedded video will guide you in streaming the video from one computer to another.
 https://www.raspberrypi.org/documentation/usage/camera/raspicam/raspivid.md
