@@ -42,7 +42,11 @@ On the client side, go to the directory of the client code and run the code usin
 In order to set up the IMU with the Raspberry Pi Zero, we used this webpage for guidance: 
 https://learn.adafruit.com/bno055-absolute-orientation-sensor-with-raspberry-pi-and-beaglebone-black/overview
 
-* //Link for setting up RPi camera
+To aid the setting up of the Raspberry Pi camera stream, we used the below webpage, directly from the RPi website, to configure the camera. This page along with the embedded video, will guide you in streaming the video from one computer to another.
+https://www.raspberrypi.org/documentation/usage/camera/raspicam/raspivid.md
+
+[![Streaming Raspberry Pi Video from One Computer to Another](https://img.youtube.com/vi/JjPsW-7FUng/0.jpg)](https://www.youtube.com/watch?v=JjPsW-7FUng "Raspberry Pi camera module streaming video to another computer
+")
 
 
 # Finished Product
