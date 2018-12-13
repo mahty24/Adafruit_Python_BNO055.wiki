@@ -1,6 +1,6 @@
 # Introduction
 Team Members: Mahetem Moges, Wayne Stevens, Nnaemeka Igwe, Chidike Iromuanya
-![](https://github.com/mahty24/Adafruit_Python_BNO055/blob/master/IMG_4282.jpg)
+
 [[https://github.com/mahty24/Adafruit_Python_BNO055/blob/master/IMG_4282.jpg]]
 
 Welcome to the WiFi FPV Controlled Robot Wiki! On this page, you will learn the components we used for this project and the steps needed to recreate the results. Our team of engineers decided to create a car robot that can be guided by data from an Adafruit BNO055 IMU, with the help of two Raspberry Pi Zeros. One Pi, located with a driver, will receive angle data from a connected IMU and send a command to the Pi on the robot. The Pi on the robot then finds these command from the data received and send them to an H-bridge that controls the robot motors. A Raspberry Pi camera mounted on the robot will also provide a live stream of the robot's path so that a driver can control the robot without seeing it directly. Data from the IMU and the camera will be sent using WiFi. 
