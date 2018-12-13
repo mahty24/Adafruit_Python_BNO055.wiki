@@ -43,7 +43,7 @@ IMU wiring](https://learn.adafruit.com/bno055-absolute-orientation-sensor-with-r
 3. click `no` for the first prompt and `yes` for the second and reboot the Pi
 
 ## Running The Code
-For both sides of the Raspberry Pi, log in to the Pis and download the GitHub repository at [Adafruit_Python_BNO055](../blob/master).
+For both sides of the Raspberry Pi, log in to the Pis and download the GitHub repository at [Adafruit_Python_BNO055](https://github.com/mahty24/Adafruit_Python_BNO055).
 For the server side, first, compile the C++ code in the server folder. Using terminal go to the directory of the server folder and run the executable file using the command `sudo ./[NAME OF THE EXECUTABLE FILE]`. It will jump to the second line and stop. It will not do anything until it connects to the client.
 
 On the client side, go to the directory of the client code and run the code using `sudo python client.py`. It will start displaying angle values and confirmation messages received from the server. You can tilt the IMU forward and backward to move the robot forward and backward respectively. Tilting to the right and the left will turn the robot likewise. 
